@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Academic documents and generated presentation assets are not source code.
+*.docx
+*.pptx
+oral_presentation_review/

@@ -1,0 +1,36 @@
+ur3e_rtde_controller:
+  ros__parameters:
+    robot_ip: 192.168.64.10
+    dry_run: true
+    timeout: 60.0
+
+    # Values preserved from planned_pick_and_place.py.
+    motion_speed: 0.10
+    descend_speed: 0.015
+    motion_acceleration: 0.08
+    approach_z: 0.066805  # Measured safe TCP height above the object
+    grasp_z: 0.008837     # DESK_TOUCH_Z (-0.008163) + 0.017
+    lift_z: 0.111837      # DESK_TOUCH_Z + 0.120
+    vertical_object_orientation: [3.141, -0.126276, 0.090007]
+    horizontal_object_orientation: [2.199, -2.301, 0.062]
+    apple_orientation: [3.141, -0.126276, 0.090007]
+    place_pose_pen: [0.179187, 0.113113, 0.016837]
+    place_pose_apple: [0.275017, 0.156018, 0.016837]
+    place_pose_bottle: [0.412032, 0.142542, 0.016837]
+
+    gripper_response_seconds: 5.0
+    open_program: rg2_open.urp
+    close_program_pen: rg2_close_pen.urp
+    close_program_apple: rg2_close_apple.urp
+    close_program_bottle: rg2_close_bottle.urp
+
+    # Conservative configurable Cartesian envelope; validate in the lab.
+    workspace_x: [0.15, 0.50]
+    workspace_y: [-0.15, 0.30]
+    workspace_z: [-0.02, 0.25]
+
+ur3e_detection_bridge:
+  ros__parameters:
+    listen_host: 0.0.0.0
+    listen_port: 5005
+    action_timeout: 240.0
